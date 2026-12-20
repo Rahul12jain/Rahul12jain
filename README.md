@@ -24,8 +24,7 @@ ML model for fraud detection, with a React + FastAPI dashboard on top.
 Personal finance insights app, built end to end.
 `React` `Node.js` `MongoDB`
 
-## GitHub stats
-![Rahul's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rahul12jain&show_icons=true)
+ 
 
 ---
  
