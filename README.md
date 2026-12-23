@@ -208,7 +208,7 @@ I regularly practice problem-solving to strengthen my algorithmic thinking, codi
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -216,7 +216,7 @@ I regularly practice problem-solving to strengthen my algorithmic thinking, codi
 
 <img width="49%" src="https://streak-stats.demolab.com/?user=Rahul12jain&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-</div>
+</div> -->
 
 ---
 
