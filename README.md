@@ -234,7 +234,7 @@ I regularly practice problem-solving to strengthen my algorithmic thinking, codi
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahul12jain&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahul12jain&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Journey" alt="GitHub Contribution Graph" />
 
 </div>
 
